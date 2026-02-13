@@ -1,0 +1,55 @@
+{
+  "indicator_settings": {
+    "length": 14,
+    "sensitivity": "Medium",
+    "alert_threshold": 0.5,
+    "use_webhook": false,
+    "webhook_url": "",
+    "show_rsi": true,
+    "show_bb": true,
+    "show_ma": true,
+    "show_signals": true,
+    "alert_on_buy": true,
+    "alert_on_sell": true
+  },
+  "webhook_settings": {
+    "enabled": false,
+    "url": "https://your-webhook-handler.example.com/webhook",
+    "secret": "your-webhook-secret",
+    "model": "openai",
+    "timeout": 30
+  },
+  "conservative_config": {
+    "description": "Lower win rate, higher accuracy",
+    "length": 20,
+    "sensitivity": "Low",
+    "alert_threshold": 0.7,
+    "show_signals": true
+  },
+  "aggressive_config": {
+    "description": "Higher win rate, more signals",
+    "length": 7,
+    "sensitivity": "High",
+    "alert_threshold": 0.3,
+    "show_signals": true
+  },
+  "webhook_alert_example": {
+    "symbol": "AAPL",
+    "price": 150.25,
+    "signal": "buy",
+    "rsi": 35.5,
+    "strength": 0.85,
+    "timestamp": "2024-02-13T14:30:00Z"
+  },
+  "ai_response_example": {
+    "status": "success",
+    "symbol": "AAPL",
+    "signal": "buy",
+    "ai_analysis": {
+      "recommendation": "BUY",
+      "confidence": 0.87,
+      "reasoning": "RSI confirms oversold. Price above MA. Volume supports entry.",
+      "risks": "Watch for resistance at 152.50"
+    }
+  }
+}

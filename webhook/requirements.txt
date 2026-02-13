@@ -1,0 +1,18 @@
+# Core dependencies
+Flask==2.3.3
+python-dotenv==1.0.0
+
+# AI APIs (install as needed)
+openai==0.28.1          # For GPT-4, GPT-3.5-turbo
+anthropic==0.3.0        # For Claude models
+
+# Optional but recommended
+requests==2.31.0        # For HTTP calls
+gunicorn==21.2.0        # Production server
+python-dateutil==2.8.2  # Date utilities
+
+# Development
+pytest==7.4.3           # Testing
+pytest-cov==4.1.0       # Coverage
+black==23.10.0          # Code formatting
+flake8==6.1.0           # Linting
